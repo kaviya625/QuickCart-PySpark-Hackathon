@@ -1,0 +1,6 @@
+dataset,total_rows,total_null_values,duplicate_primary_keys,missing_primary_keys,negative_numeric_values,validation_status
+customers,8046,58,46,0,0,CHECK
+orders,120100,561,34544,0,200,CHECK
+products,600,4,0,0,2,PASS
+payments,56127,33,0,0,0,PASS
+deliveries,51465,4132,0,0,0,PASS

@@ -1,0 +1,501 @@
+customer_id,customer_name,email,city,customer_segment,registration_date
+C01982,Priya Reddy,priya.reddy1982@example.com,Visakhapatnam,New,2022-05-11
+C03636,Aarav Khan,aarav.khan3636@example.com,Chennai,VIP,2025-10-20
+C00114,Aarav Das,aarav.das114@example.com,Chennai,New,2024-05-08
+C00211,Diya Khan,diya.khan211@example.com,Bengaluru,Premium,2024-07-30
+C03670,Kabir Nair,kabir.nair3670@example.com,Bengaluru,VIP,2024-11-05
+C00394,Vivaan Patel,vivaan.patel394@example.com,Pune,Premium,2022-07-18
+C01897,Sara Patel,sara.patel1897@example.com,Bengaluru,Regular,2024-04-17
+C00291,Ishaan Das,ishaan.das291@example.com,Hyderabad,Regular,2022-06-06
+C00503,Rohan Iyer,,Chennai,Regular,2022-05-20
+C00121,Ananya Gupta,ananya.gupta121@example.com,Kolkata,New,2023-07-24
+C01030,Aarav Das,aarav.das1030@example.com,Chennai,Regular,2024-09-02
+C03911,Aarav Sharma,aarav.sharma3911@example.com,Hyderabad,New,2025-05-11
+C07380,Kabir Patel,kabir.patel7380@example.com,Bengaluru,VIP,2022-01-22
+C01971,Sara Iyer,sara.iyer1971@example.com,Delhi,Regular,2024-11-21
+C06955,Sara Sharma,sara.sharma6955@example.com,Hyderabad,VIP,2024-12-06
+C02099,Vivaan Nair,vivaan.nair2099@example.com,Delhi,Regular,2022-01-28
+C00588,Priya Gupta,priya.gupta588@example.com,Bengaluru,Premium,2025-03-18
+C04564,Ananya Reddy,ananya.reddy4564@example.com,Hyderabad,Premium,2024-05-09
+C01636,Sara Iyer,,Visakhapatnam,Premium,2025-05-25
+C05091,Nisha Patel,nisha.patel5091@example.com,Bengaluru,VIP,2024-03-04
+C02747,Ishaan Nair,ishaan.nair2747@example.com,Kolkata,New,2025-07-16
+C05474,Sara Nair,sara.nair5474@example.com,Hyderabad,New,2022-09-07
+C05490,Sara Rao,sara.rao5490@example.com,Mumbai,New,2023-08-13
+C07270,Diya Gupta,diya.gupta7270@example.com,Pune,New,2023-03-08
+C07355,Rohan Nair,rohan.nair7355@example.com,Visakhapatnam,Premium,2023-03-24
+C07878,Aarav Singh,aarav.singh7878@example.com,Hyderabad,New,2024-08-10
+C01171,Vivaan Gupta,vivaan.gupta1171@example.com,Bengaluru,Regular,2024-12-08
+C00214,Nisha Patel,nisha.patel214@example.com,Kolkata,New,2025-11-14
+C07209,Rohan Iyer,rohan.iyer7209@example.com,Hyderabad,New,2024-03-05
+C05308,Aarav Das,aarav.das5308@example.com,Hyderabad,New,2022-12-06
+C07668,Vivaan Khan,vivaan.khan7668@example.com,Visakhapatnam,VIP,2022-10-09
+C03338,Vivaan Sharma,vivaan.sharma3338@example.com,Hyderabad,Premium,2022-11-04
+C04073,Arjun Singh,arjun.singh4073@example.com,Mumbai,VIP,2022-03-07
+C05217,Diya Reddy,diya.reddy5217@example.com,Visakhapatnam,VIP,2022-04-10
+C05436,Kabir Patel,kabir.patel5436@example.com,Pune,New,2023-03-06
+C00518,Aarav Sharma,aarav.sharma518@example.com,Bengaluru,VIP,2025-01-17
+C01306,Nisha Nair,nisha.nair1306@example.com,Chennai,New,2022-08-11
+C05300,Diya Khan,diya.khan5300@example.com,Chennai,VIP,2022-07-05
+C04736,Nisha Singh,nisha.singh4736@example.com,Mumbai,VIP,2023-05-30
+C01587,Diya Reddy,diya.reddy1587@example.com,Hyderabad,VIP,2024-07-18
+C03775,Rohan Sharma,rohan.sharma3775@example.com,Chennai,Regular,2022-08-13
+C03196,Diya Khan,diya.khan3196@example.com,Bengaluru,New,2023-04-14
+C00909,Vivaan Iyer,vivaan.iyer909@example.com,Mumbai,Premium,2025-01-29
+C05078,Nisha Iyer,nisha.iyer5078@example.com,Visakhapatnam,Regular,2025-05-12
+C00321,Nisha Patel,nisha.patel321@example.com,Bengaluru,New,2023-04-25
+C02043,Rohan Gupta,rohan.gupta2043@example.com,Bengaluru,New,2023-10-28
+C05900,Priya Patel,priya.patel5900@example.com,Chennai,VIP,2023-01-03
+C03152,Priya Gupta,priya.gupta3152@example.com,Chennai,VIP,2025-02-27
+C06693,Meera Gupta,meera.gupta6693@example.com,Mumbai,Premium,2025-10-08
+C04553,Vivaan Sharma,vivaan.sharma4553@example.com,Hyderabad,VIP,2024-03-15
+C05327,Arjun Patel,,Hyderabad,Premium,2022-09-04
+C04469,Nisha Nair,nisha.nair4469@example.com,Pune,Regular,2023-10-08
+C02333,Nisha Sharma,nisha.sharma2333@example.com,Hyderabad,New,2024-08-27
+C02915,Sara Iyer,sara.iyer2915@example.com,Hyderabad,Premium,2022-05-14
+C02427,Aarav Patel,aarav.patel2427@example.com,Kolkata,VIP,2022-02-23
+C05689,Kabir Gupta,kabir.gupta5689@example.com,Mumbai,Regular,2023-09-27
+C00531,Meera Das,meera.das531@example.com,Kolkata,Regular,2023-09-24
+C07033,Diya Khan,diya.khan7033@example.com,Delhi,New,2023-08-22
+C06102,Ishaan Patel,ishaan.patel6102@example.com,Pune,Regular,2023-06-16
+C06992,Rohan Iyer,rohan.iyer6992@example.com,Hyderabad,New,2023-03-28
+C02464,Arjun Gupta,arjun.gupta2464@example.com,Mumbai,Premium,2024-05-07
+C02776,Diya Singh,diya.singh2776@example.com,Hyderabad,Regular,2025-02-24
+C02649,Sara Reddy,sara.reddy2649@example.com,Bengaluru,Premium,2024-05-15
+C00530,Diya Nair,diya.nair530@example.com,Delhi,New,2024-03-08
+C04588,Aarav Reddy,aarav.reddy4588@example.com,Pune,New,2025-11-13
+C06648,Diya Iyer,diya.iyer6648@example.com,Mumbai,VIP,2023-10-27
+C07239,Arjun Das,arjun.das7239@example.com,Hyderabad,Premium,2024-07-13
+C07542,Priya Patel,priya.patel7542@example.com,Bengaluru,VIP,2023-10-10
+C04471,Nisha Reddy,nisha.reddy4471@example.com,Visakhapatnam,Premium,2025-07-24
+C05944,Kabir Nair,kabir.nair5944@example.com,Visakhapatnam,VIP,2023-08-13
+C06787,Nisha Gupta,nisha.gupta6787@example.com,Bengaluru,VIP,2022-12-09
+C07762,Aarav Das,aarav.das7762@example.com,Kolkata,VIP,2023-11-21
+C04148,Aarav Rao,aarav.rao4148@example.com,Delhi,New,2025-02-15
+C00718,Ishaan Reddy,ishaan.reddy718@example.com,Visakhapatnam,Regular,2022-06-01
+C02984,Sara Sharma,sara.sharma2984@example.com,Chennai,New,2025-02-14
+C05963,Meera Nair,meera.nair5963@example.com,Bengaluru,New,2022-01-01
+C03860,Vivaan Sharma,vivaan.sharma3860@example.com,Delhi,Regular,2025-01-05
+C05137,Arjun Gupta,arjun.gupta5137@example.com,Hyderabad,VIP,2023-05-13
+C05893,Arjun Iyer,arjun.iyer5893@example.com,Mumbai,Premium,2024-01-31
+C05269,Aarav Sharma,aarav.sharma5269@example.com,Hyderabad,New,2023-03-26
+C06592,Aarav Nair,aarav.nair6592@example.com,Kolkata,Regular,2023-10-19
+C01217,Rohan Rao,rohan.rao1217@example.com,Kolkata,VIP,2022-04-01
+C01489,Diya Rao,diya.rao1489@example.com,Hyderabad,Premium,2024-10-10
+C06655,Sara Rao,sara.rao6655@example.com,Pune,Premium,2024-04-03
+C01573,Ishaan Das,ishaan.das1573@example.com,Pune,Regular,2023-06-24
+C01961,Priya Nair,priya.nair1961@example.com,Visakhapatnam,Premium,2022-02-14
+C02733,Ananya Khan,ananya.khan2733@example.com,Visakhapatnam,Regular,2024-03-27
+C07769,Ishaan Gupta,ishaan.gupta7769@example.com,Delhi,VIP,2022-09-13
+C03914,Vivaan Sharma,vivaan.sharma3914@example.com,Bengaluru,VIP,2025-10-30
+C03733,Sara Khan,sara.khan3733@example.com,Bengaluru,VIP,2023-08-23
+C00642,Aarav Das,aarav.das642@example.com,Chennai,Regular,2024-12-08
+C02625,Nisha Nair,nisha.nair2625@example.com,Pune,Premium,2024-11-14
+C00597,Nisha Patel,nisha.patel597@example.com,Bengaluru,Regular,2022-10-05
+C02756,Kabir Gupta,kabir.gupta2756@example.com,Kolkata,VIP,2025-06-02
+C01386,Kabir Rao,kabir.rao1386@example.com,Pune,Regular,2025-06-25
+C00603,Sara Das,sara.das603@example.com,Chennai,Regular,2024-07-27
+C07027,Priya Reddy,priya.reddy7027@example.com,Bengaluru,Premium,2022-08-26
+C04618,Diya Das,diya.das4618@example.com,Kolkata,VIP,2022-06-18
+C07732,Arjun Iyer,arjun.iyer7732@example.com,Kolkata,Premium,2023-01-20
+C06834,Diya Khan,diya.khan6834@example.com,Hyderabad,Regular,2024-08-11
+C02228,Aarav Singh,aarav.singh2228@example.com,Mumbai,Regular,2024-07-29
+C00516,Meera Singh,meera.singh516@example.com,Visakhapatnam,Premium,2024-12-17
+C04144,Aarav Iyer,aarav.iyer4144@example.com,Mumbai,VIP,2022-09-02
+C02387,Sara Rao,sara.rao2387@example.com,Hyderabad,New,2022-05-18
+C01968,Ananya Khan,ananya.khan1968@example.com,Bengaluru,Regular,2024-01-12
+C02868,Priya Gupta,priya.gupta2868@example.com,Delhi,VIP,2024-12-06
+C02017,Priya Khan,priya.khan2017@example.com,Chennai,Premium,2025-03-24
+C01311,Arjun Nair,arjun.nair1311@example.com,Delhi,VIP,2024-03-12
+C04220,Sara Sharma,sara.sharma4220@example.com,Visakhapatnam,Premium,2023-02-14
+C00972,Meera Sharma,meera.sharma972@example.com,Mumbai,Premium,2024-03-31
+C07050,Priya Patel,priya.patel7050@example.com,Hyderabad,New,2025-11-02
+C06590,Priya Nair,priya.nair6590@example.com,Delhi,Regular,2024-11-04
+C03078,Aarav Patel,aarav.patel3078@example.com,Visakhapatnam,VIP,2025-07-15
+C02424,Vivaan Reddy,vivaan.reddy2424@example.com,Hyderabad,VIP,2024-10-11
+C06483,Vivaan Nair,vivaan.nair6483@example.com,Hyderabad,VIP,2025-12-24
+C02952,Sara Patel,sara.patel2952@example.com,Kolkata,Regular,2024-12-16
+C04050,Sara Patel,sara.patel4050@example.com,Hyderabad,New,2024-06-15
+C07330,Ishaan Khan,ishaan.khan7330@example.com,Kolkata,Regular,2024-04-21
+C04323,Aarav Khan,bad.email,Hyderabad,VIP,2023-06-04
+C02928,Sara Sharma,sara.sharma2928@example.com,Pune,New,2023-02-15
+C07601,Rohan Iyer,rohan.iyer7601@example.com,Hyderabad,Regular,2025-01-29
+C01640,Aarav Sharma,aarav.sharma1640@example.com,Chennai,Regular,2025-06-18
+C06981,Rohan Rao,rohan.rao6981@example.com,Kolkata,Regular,2023-09-21
+C05206,Rohan Rao,rohan.rao5206@example.com,Bengaluru,Premium,2024-12-23
+C00687,Arjun Rao,arjun.rao687@example.com,Hyderabad,VIP,2024-02-23
+C04228,Diya Iyer,diya.iyer4228@example.com,Chennai,Regular,2025-07-23
+C03371,Nisha Singh,nisha.singh3371@example.com,Pune,Regular,2024-06-09
+C03433,Ishaan Patel,ishaan.patel3433@example.com,Hyderabad,New,2025-12-18
+C06066,Diya Reddy,diya.reddy6066@example.com,Hyderabad,Premium,2025-06-19
+C02127,Aarav Das,aarav.das2127@example.com,Mumbai,Premium,2023-08-27
+C04362,Nisha Das,nisha.das4362@example.com,Visakhapatnam,New,2024-10-14
+C05748,Sara Khan,sara.khan5748@example.com,Bengaluru,Premium,2023-09-06
+C05018,Meera Rao,meera.rao5018@example.com,Delhi,VIP,2025-02-12
+C07644,Rohan Sharma,rohan.sharma7644@example.com,Bengaluru,Regular,2025-05-28
+C00337,Rohan Singh,rohan.singh337@example.com,Pune,Regular,2024-10-20
+C01209,Nisha Sharma,nisha.sharma1209@example.com,Chennai,Premium,2025-12-15
+C07228,Ishaan Patel,ishaan.patel7228@example.com,Pune,VIP,2022-08-12
+C04859,Aarav Singh,aarav.singh4859@example.com,Visakhapatnam,New,2023-04-14
+C07803,Vivaan Sharma,vivaan.sharma7803@example.com,Delhi,Regular,2025-11-04
+C05437,Meera Khan,meera.khan5437@example.com,Hyderabad,New,2025-11-25
+C07453,Arjun Reddy,arjun.reddy7453@example.com,Mumbai,Regular,2024-01-25
+C02020,Sara Rao,sara.rao2020@example.com,Visakhapatnam,Regular,2024-04-10
+C01143,Diya Singh,diya.singh1143@example.com,Bengaluru,Regular,2022-10-10
+C03898,Ishaan Sharma,ishaan.sharma3898@example.com,Bengaluru,New,2023-10-14
+C04371,Ananya Reddy,ananya.reddy4371@example.com,Mumbai,VIP,2023-10-09
+C01717,Nisha Patel,nisha.patel1717@example.com,Hyderabad,New,2023-12-21
+C00045,Rohan Das,rohan.das45@example.com,Pune,New,2022-04-21
+C05713,Rohan Das,rohan.das5713@example.com,Hyderabad,Premium,2024-08-07
+C03619,Rohan Rao,rohan.rao3619@example.com,Hyderabad,Premium,2025-09-30
+C04642,Vivaan Iyer,vivaan.iyer4642@example.com,Hyderabad,Regular,2025-11-06
+C00034,Priya Gupta,priya.gupta34@example.com,Chennai,VIP,2022-09-20
+C02753,Ishaan Sharma,ishaan.sharma2753@example.com,Pune,Regular,2023-12-03
+C02922,Vivaan Rao,vivaan.rao2922@example.com,Hyderabad,Regular,2023-02-03
+C06359,Nisha Nair,nisha.nair6359@example.com,Hyderabad,VIP,2023-12-10
+C06647,Meera Das,meera.das6647@example.com,Bengaluru,Premium,2025-11-27
+C03088,Vivaan Nair,vivaan.nair3088@example.com,Pune,VIP,2022-06-16
+C05447,Vivaan Singh,vivaan.singh5447@example.com,Hyderabad,Regular,2024-09-02
+C02824,Rohan Sharma,rohan.sharma2824@example.com,Hyderabad,Premium,2024-08-09
+C06051,Diya Singh,diya.singh6051@example.com,Delhi,Premium,2023-10-01
+C07329,Meera Rao,meera.rao7329@example.com,Hyderabad,Premium,2025-04-25
+C04273,Ananya Gupta,ananya.gupta4273@example.com,Chennai,New,2023-07-12
+C01289,Ishaan Iyer,ishaan.iyer1289@example.com,Pune,New,2022-01-25
+C07791,Aarav Reddy,aarav.reddy7791@example.com,Hyderabad,Regular,2024-07-31
+C03587,Priya Reddy,priya.reddy3587@example.com,Mumbai,New,2024-11-05
+C01797,Diya Das,diya.das1797@example.com,Bengaluru,Regular,2022-10-03
+C04959,Ananya Singh,ananya.singh4959@example.com,Mumbai,VIP,2025-10-10
+C03393,Arjun Singh,arjun.singh3393@example.com,Hyderabad,Premium,2023-12-31
+C03865,Sara Rao,sara.rao3865@example.com,Mumbai,Regular,2025-01-09
+C01683,Ishaan Gupta,ishaan.gupta1683@example.com,Hyderabad,VIP,2022-10-19
+C06571,Diya Khan,diya.khan6571@example.com,Mumbai,Regular,2022-05-31
+C01536,Arjun Das,arjun.das1536@example.com,Pune,Premium,2024-12-31
+C01732,Vivaan Singh,vivaan.singh1732@example.com,Mumbai,New,2023-04-25
+C02690,Ishaan Iyer,ishaan.iyer2690@example.com,Pune,New,2025-01-31
+C00383,Arjun Patel,arjun.patel383@example.com,Chennai,Regular,2024-10-26
+C04844,Nisha Nair,nisha.nair4844@example.com,Delhi,Regular,2023-12-12
+C05991,Sara Patel,sara.patel5991@example.com,Hyderabad,New,2024-08-02
+C04591,Arjun Sharma,arjun.sharma4591@example.com,Chennai,New,2025-06-15
+C04131,Rohan Das,rohan.das4131@example.com,Mumbai,VIP,2025-12-06
+C02835,Aarav Khan,aarav.khan2835@example.com,Visakhapatnam,VIP,2022-10-20
+C01065,Kabir Das,kabir.das1065@example.com,Chennai,Regular,2023-01-31
+C01463,Vivaan Das,vivaan.das1463@example.com,Pune,Regular,2024-11-30
+C05205,Sara Nair,sara.nair5205@example.com,Chennai,Regular,2022-04-18
+C03355,Sara Iyer,sara.iyer3355@example.com,Hyderabad,New,2023-08-02
+C06819,Ishaan Nair,ishaan.nair6819@example.com,Hyderabad,VIP,2024-10-19
+C04726,Priya Singh,priya.singh4726@example.com,Visakhapatnam,VIP,2024-11-05
+C04952,Arjun Iyer,arjun.iyer4952@example.com,Bengaluru,New,2024-03-29
+C00027,Priya Sharma,priya.sharma27@example.com,Kolkata,VIP,2025-08-05
+C03508,Kabir Das,kabir.das3508@example.com,Hyderabad,Premium,2022-11-03
+C01779,Aarav Khan,aarav.khan1779@example.com,Mumbai,Premium,2023-03-25
+C00334,Sara Gupta,bad.email,Mumbai,VIP,2022-02-08
+C00831,Meera Reddy,meera.reddy831@example.com,Delhi,Regular,2025-10-03
+C07645,Meera Nair,meera.nair7645@example.com,Chennai,Regular,2024-12-18
+C07090,Kabir Khan,kabir.khan7090@example.com,Mumbai,New,2023-03-29
+C07857,Aarav Gupta,aarav.gupta7857@example.com,Bengaluru,New,2022-05-19
+C06584,Diya Das,diya.das6584@example.com,Hyderabad,VIP,2025-07-24
+C03076,Meera Gupta,meera.gupta3076@example.com,Visakhapatnam,Premium,2023-04-27
+C02518,Priya Khan,priya.khan2518@example.com,Hyderabad,Premium,2023-09-24
+C01384,Aarav Sharma,aarav.sharma1384@example.com,Hyderabad,Regular,2024-09-22
+C04841,Kabir Rao,kabir.rao4841@example.com,Bengaluru,VIP,2025-11-24
+C00950,Rohan Nair,rohan.nair950@example.com,Hyderabad,Premium,2023-02-19
+C05198,Sara Iyer,sara.iyer5198@example.com,Hyderabad,VIP,2022-04-14
+C05767,Sara Singh,sara.singh5767@example.com,Chennai,Regular,2023-01-21
+C06694,Sara Das,sara.das6694@example.com,Mumbai,Regular,2024-02-14
+C00180,Rohan Rao,rohan.rao180@example.com,Chennai,Regular,2023-10-07
+C04920,Ishaan Gupta,ishaan.gupta4920@example.com,Mumbai,New,2022-12-05
+C05959,Arjun Reddy,arjun.reddy5959@example.com,Kolkata,New,2025-04-11
+C01137,Kabir Patel,kabir.patel1137@example.com,Chennai,New,2024-03-03
+C03339,Kabir Nair,kabir.nair3339@example.com,Kolkata,Regular,not_a_date
+C01702,Vivaan Rao,vivaan.rao1702@example.com,Chennai,Premium,2023-01-10
+C05387,Arjun Rao,arjun.rao5387@example.com,Pune,New,2024-05-02
+C06317,Rohan Reddy,rohan.reddy6317@example.com,Chennai,Regular,2023-04-14
+C05369,Diya Iyer,diya.iyer5369@example.com,Kolkata,Regular,2024-02-02
+C03049,Sara Singh,sara.singh3049@example.com,Kolkata,New,2023-08-13
+C04225,Ishaan Rao,ishaan.rao4225@example.com,Chennai,VIP,2024-09-06
+C02410,Priya Rao,priya.rao2410@example.com,Mumbai,Premium,2023-05-27
+C07844,Arjun Iyer,arjun.iyer7844@example.com,Bengaluru,VIP,2024-08-03
+C06649,Kabir Rao,kabir.rao6649@example.com,Kolkata,New,2025-08-19
+C05273,Ishaan Singh,ishaan.singh5273@example.com,Kolkata,Regular,2023-05-12
+C05093,Meera Singh,meera.singh5093@example.com,Chennai,Regular,2024-01-15
+C02528,Diya Patel,diya.patel2528@example.com,Hyderabad,Regular,2025-07-17
+C05348,Priya Rao,priya.rao5348@example.com,Chennai,Premium,2022-05-03
+C06491,Priya Sharma,priya.sharma6491@example.com,Visakhapatnam,New,2023-04-26
+C05216,Diya Khan,diya.khan5216@example.com,Pune,New,2022-05-05
+C04404,Kabir Nair,kabir.nair4404@example.com,Hyderabad,VIP,2022-01-08
+C00789,Meera Iyer,meera.iyer789@example.com,Delhi,Premium,2023-11-13
+C05676,Aarav Khan,,Hyderabad,Premium,2025-11-19
+C00259,Sara Khan,sara.khan259@example.com,Hyderabad,Regular,2024-03-27
+C04798,Ananya Nair,ananya.nair4798@example.com,Kolkata,Premium,2024-07-21
+C00013,Vivaan Nair,bad.email,Hyderabad,New,2022-11-30
+C06525,Arjun Singh,arjun.singh6525@example.com,Chennai,New,2024-11-07
+C02703,Meera Khan,meera.khan2703@example.com,Pune,Premium,2023-10-23
+C04069,Diya Reddy,diya.reddy4069@example.com,Hyderabad,Premium,2023-01-09
+C01234,Ananya Khan,ananya.khan1234@example.com,Kolkata,VIP,2024-01-15
+C01559,Rohan Khan,rohan.khan1559@example.com,Chennai,VIP,2025-10-18
+C07836,Arjun Khan,arjun.khan7836@example.com,Bengaluru,Premium,2025-04-26
+C03127,Diya Sharma,diya.sharma3127@example.com,Hyderabad,Premium,2023-02-26
+C00410,Nisha Das,nisha.das410@example.com,Visakhapatnam,VIP,2025-04-30
+C04139,Aarav Das,aarav.das4139@example.com,Delhi,VIP,2024-06-20
+C03415,Kabir Singh,kabir.singh3415@example.com,Kolkata,Regular,2024-01-13
+C06426,Rohan Sharma,rohan.sharma6426@example.com,Mumbai,VIP,2022-11-12
+C06259,Arjun Singh,arjun.singh6259@example.com,Kolkata,Regular,2024-04-16
+C04967,Arjun Singh,arjun.singh4967@example.com,Visakhapatnam,Regular,2023-08-02
+C01738,Nisha Khan,nisha.khan1738@example.com,Hyderabad,VIP,2023-01-28
+C02391,Ananya Patel,ananya.patel2391@example.com,Pune,Premium,2024-03-10
+C04114,Priya Iyer,priya.iyer4114@example.com,Pune,Premium,2022-05-19
+C07338,Meera Reddy,meera.reddy7338@example.com,Delhi,New,2023-06-03
+C01052,Ananya Patel,ananya.patel1052@example.com,Chennai,Premium,2022-09-07
+C06269,Kabir Gupta,kabir.gupta6269@example.com,Pune,Premium,2022-05-31
+C04874,Nisha Rao,nisha.rao4874@example.com,Delhi,Regular,2024-01-04
+C00982,Kabir Sharma,kabir.sharma982@example.com,Chennai,VIP,2023-11-28
+C06367,Ishaan Khan,ishaan.khan6367@example.com,Pune,VIP,2022-11-17
+C06532,Vivaan Singh,vivaan.singh6532@example.com,Mumbai,New,2022-04-17
+C06605,Vivaan Singh,vivaan.singh6605@example.com,Kolkata,New,2023-06-06
+C07995,Sara Patel,sara.patel7995@example.com,Chennai,Premium,2023-05-21
+C06568,Vivaan Khan,vivaan.khan6568@example.com,Hyderabad,New,2025-09-03
+C03421,Ishaan Nair,ishaan.nair3421@example.com,Delhi,VIP,2023-07-06
+C07700,Meera Gupta,meera.gupta7700@example.com,Visakhapatnam,New,2025-12-13
+C07264,Arjun Patel,arjun.patel7264@example.com,Hyderabad,New,2025-05-13
+C02916,Priya Patel,priya.patel2916@example.com,Mumbai,Premium,2025-05-09
+C02645,Ishaan Nair,ishaan.nair2645@example.com,Mumbai,New,2025-10-29
+C00502,Aarav Sharma,aarav.sharma502@example.com,Delhi,Regular,2022-01-14
+C05428,Nisha Khan,nisha.khan5428@example.com,Hyderabad,New,2025-01-19
+C01795,Ananya Khan,ananya.khan1795@example.com,Bengaluru,Regular,2024-03-21
+C00737,Ananya Gupta,ananya.gupta737@example.com,Kolkata,New,2022-03-13
+C06049,Priya Reddy,bad.email,Delhi,New,2024-12-27
+C06924,Diya Gupta,diya.gupta6924@example.com,Bengaluru,Regular,2022-06-28
+C07099,Rohan Gupta,rohan.gupta7099@example.com,Kolkata,VIP,2025-03-09
+C07746,Nisha Khan,nisha.khan7746@example.com,Mumbai,Regular,2022-03-27
+C07930,Vivaan Patel,vivaan.patel7930@example.com,Hyderabad,Premium,2023-04-24
+C00135,Vivaan Nair,vivaan.nair135@example.com,Bengaluru,New,2025-12-19
+C03940,Vivaan Iyer,vivaan.iyer3940@example.com,Bengaluru,VIP,2024-06-28
+C05922,Priya Singh,priya.singh5922@example.com,Hyderabad,Regular,2023-12-20
+C07383,Ishaan Reddy,ishaan.reddy7383@example.com,Chennai,Regular,2025-06-24
+C05270,Sara Iyer,sara.iyer5270@example.com,Bengaluru,Premium,2024-03-04
+C05420,Meera Khan,meera.khan5420@example.com,Mumbai,New,2022-08-03
+C07638,Arjun Reddy,arjun.reddy7638@example.com,Delhi,Premium,2024-05-04
+C07053,Sara Iyer,sara.iyer7053@example.com,Kolkata,New,2024-01-09
+C06815,Sara Patel,sara.patel6815@example.com,Bengaluru,VIP,2024-07-04
+C05057,Sara Khan,sara.khan5057@example.com,Kolkata,VIP,2025-01-07
+C06142,Nisha Nair,nisha.nair6142@example.com,Visakhapatnam,VIP,2024-04-05
+C02821,Meera Reddy,meera.reddy2821@example.com,Bengaluru,Regular,2022-10-23
+C03708,Ananya Sharma,ananya.sharma3708@example.com,Pune,Premium,2026-13-45
+C03569,Vivaan Sharma,vivaan.sharma3569@example.com,Chennai,Regular,2025-11-25
+C04472,Arjun Patel,arjun.patel4472@example.com,Chennai,Regular,2023-06-14
+C05197,Arjun Rao,arjun.rao5197@example.com,Hyderabad,VIP,2025-06-25
+C03248,Vivaan Rao,vivaan.rao3248@example.com,Bengaluru,New,2022-07-16
+C04363,Ishaan Singh,,Hyderabad,Premium,2024-03-24
+C02092,Sara Khan,sara.khan2092@example.com,Hyderabad,New,2024-01-25
+C07473,Ishaan Nair,ishaan.nair7473@example.com,Delhi,Premium,2025-03-11
+C00874,Arjun Das,arjun.das874@example.com,Bengaluru,Premium,2023-02-01
+C02606,Ishaan Reddy,ishaan.reddy2606@example.com,Kolkata,VIP,2022-12-31
+C00901,Arjun Patel,arjun.patel901@example.com,Mumbai,New,2024-06-15
+C05529,Nisha Khan,nisha.khan5529@example.com,Bengaluru,New,2024-03-22
+C07659,Priya Reddy,priya.reddy7659@example.com,Chennai,VIP,2022-03-29
+C07979,Priya Singh,priya.singh7979@example.com,Pune,VIP,2022-07-05
+C07429,Nisha Gupta,nisha.gupta7429@example.com,Mumbai,New,2024-10-07
+C05473,Ishaan Sharma,ishaan.sharma5473@example.com,Visakhapatnam,Premium,2022-01-16
+C04692,Sara Nair,sara.nair4692@example.com,Kolkata,Premium,2023-10-13
+C02148,Vivaan Sharma,vivaan.sharma2148@example.com,Bengaluru,Regular,2023-09-26
+C04013,Meera Iyer,meera.iyer4013@example.com,Bengaluru,New,2024-01-10
+C03392,Kabir Rao,kabir.rao3392@example.com,Bengaluru,New,2024-09-12
+C07751,Vivaan Rao,vivaan.rao7751@example.com,Visakhapatnam,Regular,2024-10-18
+C02499,Vivaan Rao,vivaan.rao2499@example.com,Hyderabad,Premium,2025-07-23
+C06484,Kabir Sharma,kabir.sharma6484@example.com,Chennai,VIP,2025-04-01
+C01787,Nisha Nair,nisha.nair1787@example.com,Pune,Premium,2022-04-05
+C06949,Priya Gupta,priya.gupta6949@example.com,Hyderabad,Regular,2023-01-20
+C05438,Sara Singh,sara.singh5438@example.com,Visakhapatnam,New,2024-09-21
+C06789,Arjun Iyer,arjun.iyer6789@example.com,Bengaluru,Regular,2024-04-08
+C05763,Meera Reddy,meera.reddy5763@example.com,Bengaluru,Regular,2023-09-07
+C04891,Diya Nair,diya.nair4891@example.com,Hyderabad,Regular,2023-12-03
+C07284,Arjun Singh,arjun.singh7284@example.com,Visakhapatnam,Premium,2025-03-13
+C02401,Aarav Gupta,aarav.gupta2401@example.com,Mumbai,VIP,2024-06-02
+C07124,Nisha Reddy,nisha.reddy7124@example.com,Mumbai,Regular,2022-07-18
+C00819,Sara Reddy,sara.reddy819@example.com,Hyderabad,New,2022-03-22
+C07538,Kabir Khan,kabir.khan7538@example.com,Hyderabad,Premium,2022-12-28
+C01665,Meera Iyer,meera.iyer1665@example.com,Hyderabad,New,2023-05-10
+C05398,Ananya Patel,ananya.patel5398@example.com,Hyderabad,Regular,2024-10-21
+C03902,Diya Patel,diya.patel3902@example.com,Mumbai,Premium,2025-01-24
+C00241,Vivaan Gupta,vivaan.gupta241@example.com,Hyderabad,Regular,2025-08-07
+C03647,Kabir Sharma,kabir.sharma3647@example.com,Chennai,New,2024-10-20
+C05096,Sara Rao,sara.rao5096@example.com,Pune,VIP,2023-03-19
+C05272,Priya Rao,priya.rao5272@example.com,Mumbai,VIP,2025-09-16
+C05525,Diya Sharma,diya.sharma5525@example.com,Bengaluru,VIP,2025-05-14
+C00746,Rohan Iyer,rohan.iyer746@example.com,Visakhapatnam,Regular,2022-08-05
+C04944,Aarav Nair,aarav.nair4944@example.com,Bengaluru,Premium,2025-09-25
+C06975,Aarav Nair,aarav.nair6975@example.com,Chennai,New,2023-11-13
+C02336,Ishaan Iyer,ishaan.iyer2336@example.com,Mumbai,New,2025-03-30
+C02614,Kabir Khan,kabir.khan2614@example.com,Mumbai,New,2023-06-19
+C01219,Aarav Sharma,aarav.sharma1219@example.com,Hyderabad,VIP,2022-02-16
+C05227,Meera Gupta,meera.gupta5227@example.com,Mumbai,Regular,2025-03-19
+C00432,Aarav Rao,aarav.rao432@example.com,Hyderabad,VIP,2022-04-18
+C01166,Kabir Iyer,kabir.iyer1166@example.com,Bengaluru,Premium,2022-07-05
+C06760,Arjun Sharma,arjun.sharma6760@example.com,Kolkata,New,2023-06-11
+C03700,Ishaan Nair,ishaan.nair3700@example.com,Hyderabad,VIP,2022-02-02
+C04374,Priya Patel,priya.patel4374@example.com,Mumbai,VIP,2022-03-29
+C07801,Arjun Khan,arjun.khan7801@example.com,Delhi,Regular,2023-02-14
+C06711,Meera Gupta,meera.gupta6711@example.com,Delhi,Regular,2022-11-01
+C04137,Diya Rao,diya.rao4137@example.com,Hyderabad,New,2022-04-07
+C04953,Aarav Das,aarav.das4953@example.com,Bengaluru,VIP,2022-02-14
+C06414,Meera Sharma,meera.sharma6414@example.com,Delhi,Premium,2024-11-11
+C01070,Kabir Iyer,kabir.iyer1070@example.com,Chennai,Premium,2024-07-09
+C02489,Ananya Rao,ananya.rao2489@example.com,Chennai,New,2022-02-26
+C03568,Ananya Gupta,ananya.gupta3568@example.com,Chennai,VIP,2024-05-06
+C02944,Diya Khan,diya.khan2944@example.com,Chennai,New,2023-01-21
+C04464,Meera Sharma,meera.sharma4464@example.com,Delhi,VIP,2023-08-29
+C00273,Priya Rao,priya.rao273@example.com,Pune,New,2024-07-18
+C07701,Rohan Iyer,,Chennai,Premium,2026-13-45
+C02783,Rohan Gupta,rohan.gupta2783@example.com,Delhi,Regular,2024-11-15
+C04619,Diya Reddy,diya.reddy4619@example.com,Bengaluru,VIP,2024-07-02
+C04838,Meera Das,meera.das4838@example.com,Chennai,Premium,2022-08-21
+C03690,Ishaan Iyer,ishaan.iyer3690@example.com,Pune,Premium,2025-10-31
+C05854,Diya Gupta,diya.gupta5854@example.com,Delhi,Premium,2022-01-02
+C02943,Arjun Rao,arjun.rao2943@example.com,Mumbai,Premium,2024-01-19
+C07190,Rohan Reddy,rohan.reddy7190@example.com,Bengaluru,Regular,2023-07-16
+C05749,Kabir Das,kabir.das5749@example.com,Visakhapatnam,Regular,2025-09-19
+C00487,Meera Sharma,meera.sharma487@example.com,Bengaluru,VIP,2022-04-16
+C07936,Priya Sharma,priya.sharma7936@example.com,Hyderabad,VIP,2025-09-17
+C00250,Sara Das,sara.das250@example.com,Bengaluru,Premium,2024-07-14
+C05347,Sara Nair,sara.nair5347@example.com,Mumbai,Premium,2022-04-17
+C01079,Vivaan Reddy,vivaan.reddy1079@example.com,Delhi,New,2025-09-09
+C00230,Rohan Das,rohan.das230@example.com,Visakhapatnam,Premium,2024-08-23
+C03488,Vivaan Iyer,vivaan.iyer3488@example.com,Hyderabad,VIP,2023-04-15
+C02828,Sara Singh,sara.singh2828@example.com,Visakhapatnam,Premium,2024-11-20
+C00772,Kabir Das,kabir.das772@example.com,Mumbai,New,2023-09-04
+C07353,Nisha Nair,nisha.nair7353@example.com,Bengaluru,VIP,2024-03-19
+C00620,Priya Iyer,priya.iyer620@example.com,Pune,Premium,2023-03-21
+C01786,Ananya Rao,ananya.rao1786@example.com,Bengaluru,VIP,2023-10-14
+C07252,Ananya Sharma,ananya.sharma7252@example.com,Kolkata,Premium,2024-03-09
+C03366,Nisha Gupta,nisha.gupta3366@example.com,Chennai,Premium,2023-01-05
+C01116,Vivaan Patel,vivaan.patel1116@example.com,Delhi,Regular,2025-11-03
+C07615,Aarav Khan,aarav.khan7615@example.com,Mumbai,VIP,2024-07-12
+C01523,Nisha Patel,nisha.patel1523@example.com,Chennai,Regular,2024-01-15
+C06494,Diya Nair,diya.nair6494@example.com,Mumbai,Premium,2023-06-24
+C06084,Diya Rao,diya.rao6084@example.com,Kolkata,New,2022-03-31
+C05555,Sara Rao,sara.rao5555@example.com,Mumbai,Premium,2022-02-19
+C00714,Ishaan Sharma,ishaan.sharma714@example.com,Pune,Regular,2024-03-01
+C06544,Nisha Patel,nisha.patel6544@example.com,Delhi,New,31/02/2026
+C03065,Priya Das,priya.das3065@example.com,Mumbai,New,2023-10-27
+C06502,Vivaan Khan,vivaan.khan6502@example.com,Delhi,New,2022-08-16
+C02188,Meera Patel,meera.patel2188@example.com,Delhi,VIP,2024-05-08
+C01163,Rohan Rao,rohan.rao1163@example.com,Mumbai,Regular,2023-01-24
+C02381,Sara Gupta,sara.gupta2381@example.com,Mumbai,Regular,2023-02-17
+C01752,Vivaan Sharma,vivaan.sharma1752@example.com,Mumbai,Regular,2024-02-12
+C01965,Diya Das,diya.das1965@example.com,Delhi,Premium,2025-12-24
+C00522,Kabir Das,kabir.das522@example.com,Visakhapatnam,Premium,2025-11-12
+C04559,Vivaan Nair,vivaan.nair4559@example.com,Delhi,Regular,2025-06-30
+C03440,Ananya Sharma,ananya.sharma3440@example.com,Mumbai,Regular,2024-04-26
+C06002,Sara Das,sara.das6002@example.com,Hyderabad,New,2022-06-05
+C07944,Meera Gupta,meera.gupta7944@example.com,Delhi,Regular,2024-03-31
+C06940,Aarav Das,aarav.das6940@example.com,Hyderabad,Regular,2022-08-18
+C05804,Arjun Singh,arjun.singh5804@example.com,Hyderabad,Premium,2025-05-23
+C04993,Nisha Nair,nisha.nair4993@example.com,Mumbai,VIP,2025-08-07
+C07395,Ananya Khan,ananya.khan7395@example.com,Hyderabad,VIP,2023-05-19
+C03266,Ananya Das,ananya.das3266@example.com,Hyderabad,Premium,2023-05-25
+C04293,Sara Reddy,sara.reddy4293@example.com,Delhi,VIP,2024-11-28
+C03241,Vivaan Nair,vivaan.nair3241@example.com,Chennai,Premium,2022-01-07
+C02451,Rohan Das,rohan.das2451@example.com,Delhi,VIP,2025-06-27
+C07637,Aarav Singh,aarav.singh7637@example.com,Pune,Premium,2024-08-25
+C05011,Meera Singh,meera.singh5011@example.com,Visakhapatnam,New,2025-09-27
+C01941,Rohan Reddy,rohan.reddy1941@example.com,Chennai,VIP,2024-02-25
+C08001,New Customer 8001,new8001@example.com,Delhi,New,2026-10-15
+C08002,New Customer 8002,new8002@example.com,Delhi,New,2026-10-15
+C08003,New Customer 8003,new8003@example.com,Hyderabad,New,2026-10-15
+C08004,New Customer 8004,new8004@example.com,Delhi,New,2026-10-15
+C08005,New Customer 8005,new8005@example.com,Kolkata,New,2026-10-15
+C08006,New Customer 8006,new8006@example.com,Bengaluru,New,2026-10-15
+C08007,New Customer 8007,new8007@example.com,Pune,New,2026-10-15
+C08008,New Customer 8008,new8008@example.com,Delhi,New,2026-10-15
+C08009,New Customer 8009,new8009@example.com,Delhi,New,2026-10-15
+C08010,New Customer 8010,new8010@example.com,Bengaluru,New,2026-10-15
+C08011,New Customer 8011,new8011@example.com,Delhi,New,2026-10-15
+C08012,New Customer 8012,new8012@example.com,Bengaluru,New,2026-10-15
+C08013,New Customer 8013,new8013@example.com,Kolkata,New,2026-10-15
+C08014,New Customer 8014,new8014@example.com,Mumbai,New,2026-10-15
+C08015,New Customer 8015,new8015@example.com,Pune,New,2026-10-15
+C08016,New Customer 8016,new8016@example.com,Chennai,New,2026-10-15
+C08017,New Customer 8017,new8017@example.com,Chennai,New,2026-10-15
+C08018,New Customer 8018,new8018@example.com,Visakhapatnam,New,2026-10-15
+C08019,New Customer 8019,new8019@example.com,Chennai,New,2026-10-15
+C08020,New Customer 8020,new8020@example.com,Pune,New,2026-10-15
+C08021,New Customer 8021,new8021@example.com,Kolkata,New,2026-10-15
+C08022,New Customer 8022,new8022@example.com,Hyderabad,New,2026-10-15
+C08023,New Customer 8023,new8023@example.com,Visakhapatnam,New,2026-10-15
+C08024,New Customer 8024,new8024@example.com,Pune,New,2026-10-15
+C08025,New Customer 8025,new8025@example.com,Hyderabad,New,2026-10-15
+C08026,New Customer 8026,new8026@example.com,Mumbai,New,2026-10-15
+C08027,New Customer 8027,new8027@example.com,Kolkata,New,2026-10-15
+C08028,New Customer 8028,new8028@example.com,Bengaluru,New,2026-10-15
+C08029,New Customer 8029,new8029@example.com,Kolkata,New,2026-10-15
+C08030,New Customer 8030,new8030@example.com,Kolkata,New,2026-10-15
+C08031,New Customer 8031,new8031@example.com,Visakhapatnam,New,2026-10-15
+C08032,New Customer 8032,new8032@example.com,Visakhapatnam,New,2026-10-15
+C08033,New Customer 8033,new8033@example.com,Visakhapatnam,New,2026-10-15
+C08034,New Customer 8034,new8034@example.com,Delhi,New,2026-10-15
+C08035,New Customer 8035,new8035@example.com,Pune,New,2026-10-15
+C08036,New Customer 8036,new8036@example.com,Delhi,New,2026-10-15
+C08037,New Customer 8037,new8037@example.com,Delhi,New,2026-10-15
+C08038,New Customer 8038,new8038@example.com,Hyderabad,New,2026-10-15
+C08039,New Customer 8039,new8039@example.com,Chennai,New,2026-10-15
+C08040,New Customer 8040,new8040@example.com,Chennai,New,2026-10-15
+C08041,New Customer 8041,new8041@example.com,Chennai,New,2026-10-15
+C08042,New Customer 8042,new8042@example.com,Kolkata,New,2026-10-15
+C08043,New Customer 8043,new8043@example.com,Visakhapatnam,New,2026-10-15
+C08044,New Customer 8044,new8044@example.com,Pune,New,2026-10-15
+C08045,New Customer 8045,new8045@example.com,Visakhapatnam,New,2026-10-15
+C08046,New Customer 8046,new8046@example.com,Chennai,New,2026-10-15
+C08047,New Customer 8047,new8047@example.com,Delhi,New,2026-10-15
+C08048,New Customer 8048,new8048@example.com,Delhi,New,2026-10-15
+C08049,New Customer 8049,new8049@example.com,Delhi,New,2026-10-15
+C08050,New Customer 8050,new8050@example.com,Chennai,New,2026-10-15
+C08051,New Customer 8051,new8051@example.com,Mumbai,New,2026-10-15
+C08052,New Customer 8052,new8052@example.com,Chennai,New,2026-10-15
+C08053,New Customer 8053,new8053@example.com,Mumbai,New,2026-10-15
+C08054,New Customer 8054,new8054@example.com,Delhi,New,2026-10-15
+C08055,New Customer 8055,new8055@example.com,Mumbai,New,2026-10-15
+C08056,New Customer 8056,new8056@example.com,Mumbai,New,2026-10-15
+C08057,New Customer 8057,new8057@example.com,Hyderabad,New,2026-10-15
+C08058,New Customer 8058,new8058@example.com,Bengaluru,New,2026-10-15
+C08059,New Customer 8059,new8059@example.com,Hyderabad,New,2026-10-15
+C08060,New Customer 8060,new8060@example.com,Mumbai,New,2026-10-15
+C08061,New Customer 8061,new8061@example.com,Delhi,New,2026-10-15
+C08062,New Customer 8062,new8062@example.com,Visakhapatnam,New,2026-10-15
+C08063,New Customer 8063,new8063@example.com,Visakhapatnam,New,2026-10-15
+C08064,New Customer 8064,new8064@example.com,Mumbai,New,2026-10-15
+C08065,New Customer 8065,new8065@example.com,Chennai,New,2026-10-15
+C08066,New Customer 8066,new8066@example.com,Delhi,New,2026-10-15
+C08067,New Customer 8067,new8067@example.com,Kolkata,New,2026-10-15
+C08068,New Customer 8068,new8068@example.com,Delhi,New,2026-10-15
+C08069,New Customer 8069,new8069@example.com,Hyderabad,New,2026-10-15
+C08070,New Customer 8070,new8070@example.com,Kolkata,New,2026-10-15
+C08071,New Customer 8071,new8071@example.com,Kolkata,New,2026-10-15
+C08072,New Customer 8072,new8072@example.com,Delhi,New,2026-10-15
+C08073,New Customer 8073,new8073@example.com,Mumbai,New,2026-10-15
+C08074,New Customer 8074,new8074@example.com,Visakhapatnam,New,2026-10-15
+C08075,New Customer 8075,new8075@example.com,Chennai,New,2026-10-15
+C08076,New Customer 8076,new8076@example.com,Kolkata,New,2026-10-15
+C08077,New Customer 8077,new8077@example.com,Visakhapatnam,New,2026-10-15
+C08078,New Customer 8078,new8078@example.com,Mumbai,New,2026-10-15
+C08079,New Customer 8079,new8079@example.com,Chennai,New,2026-10-15
+C08080,New Customer 8080,new8080@example.com,Chennai,New,2026-10-15
+C08081,New Customer 8081,new8081@example.com,Mumbai,New,2026-10-15
+C08082,New Customer 8082,new8082@example.com,Kolkata,New,2026-10-15
+C08083,New Customer 8083,new8083@example.com,Kolkata,New,2026-10-15
+C08084,New Customer 8084,new8084@example.com,Chennai,New,2026-10-15
+C08085,New Customer 8085,new8085@example.com,Delhi,New,2026-10-15
+C08086,New Customer 8086,new8086@example.com,Mumbai,New,2026-10-15
+C08087,New Customer 8087,new8087@example.com,Pune,New,2026-10-15
+C08088,New Customer 8088,new8088@example.com,Visakhapatnam,New,2026-10-15
+C08089,New Customer 8089,new8089@example.com,Kolkata,New,2026-10-15
+C08090,New Customer 8090,new8090@example.com,Visakhapatnam,New,2026-10-15
+C08091,New Customer 8091,new8091@example.com,Chennai,New,2026-10-15
+C08092,New Customer 8092,new8092@example.com,Mumbai,New,2026-10-15
+C08093,New Customer 8093,new8093@example.com,Mumbai,New,2026-10-15
+C08094,New Customer 8094,new8094@example.com,Visakhapatnam,New,2026-10-15
+C08095,New Customer 8095,new8095@example.com,Bengaluru,New,2026-10-15
+C08096,New Customer 8096,new8096@example.com,Kolkata,New,2026-10-15
+C08097,New Customer 8097,new8097@example.com,Mumbai,New,2026-10-15
+C08098,New Customer 8098,new8098@example.com,Hyderabad,New,2026-10-15
+C08099,New Customer 8099,new8099@example.com,Hyderabad,New,2026-10-15
+C08100,New Customer 8100,new8100@example.com,Delhi,New,2026-10-15

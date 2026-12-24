@@ -1,0 +1,18 @@
+QUICKCART PERFORMANCE REPORT
+============================
+
+Standard join rows: 120100
+Optimized join rows: 120100
+Standard join time: 0.408 seconds
+Optimized join time: 6.762 seconds
+Cached query time: 0.263 seconds
+Invalid payment amounts: 36
+Row counts match: True
+
+Optimization techniques:
+1. Broadcast joins
+2. DataFrame caching
+3. Adaptive Query Execution
+4. Shuffle partition configuration
+5. Execution plan analysis
+6. Safe numeric conversion
