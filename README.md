@@ -3,11 +3,11 @@
 
 ## 📌 Project Overview
 
-QuickCart is a data engineering and analytics project developed as part of a team hackathon.
+QuickCart is an e-commerce data engineering and analytics project developed as part of a team hackathon.
 
-The project uses **Python, PySpark, MySQL Workbench, and Power BI** to process, clean, validate, analyze, and visualize e-commerce data.
+The project uses Python, PySpark, MySQL Workbench, and Power BI to process, clean, validate, analyze, and visualize e-commerce data.
 
-The main objective is to transform raw e-commerce datasets into meaningful business insights through distributed data processing, SQL analysis, and interactive dashboards.
+The main objective is to transform raw e-commerce datasets into meaningful business insights through data processing, SQL analysis, and interactive dashboards.
 
 ---
 
@@ -34,84 +34,9 @@ The main objective is to transform raw e-commerce datasets into meaningful busin
 | PySpark | Big data processing |
 | Pandas | Supporting data handling |
 | MySQL Workbench | SQL validation and business queries |
-| Power BI | Data visualization and dashboard |
+| Power BI | Data visualization and dashboards |
 | VS Code | Development environment |
 | Git & GitHub | Version control and collaboration |
-
----
-
-## 📂 Project Structure
-
-```text
-QuickCart-PySpark-Hackathon/
-│
-├── data/
-│   ├── raw/
-│   ├── batch1/
-│   ├── batch2/
-│   ├── cleaned/
-│   ├── rejected/
-│   └── incremental/
-│
-├── src/
-│   ├── 01_ingestion.py
-│   ├── 02_data_cleaning.py
-│   ├── 03_data_validation.py
-│   ├── 04_data_joins.py
-│   ├── 05_sales_analytics.py
-│   ├── 06_window_functions.py
-│   ├── 07_incremental_processing.py
-│   └── 08_performance_optimization.py
-│
-├── notebooks/
-│   ├── data_exploration.ipynb
-│   ├── pyspark_analysis.ipynb
-│   └── performance_testing.ipynb
-│
-├── sql/
-│   ├── validation_queries.sql
-│   └── business_queries.sql
-│
-├── output/
-│   ├── parquet/
-│   ├── reports/
-│   └── quality_reports/
-│
-├── screenshots/
-│   ├── data_cleaning/
-│   ├── joins_and_analytics/
-│   ├── sql_validation/
-│   ├── power_bi_dashboard/
-│   ├── performance_testing/
-│   └── troubleshooting/
-│
-├── architecture/
-│   ├── architecture_diagram.png
-│   └── workflow_diagram.png
-│
-├── dashboard/
-│   └── QuickCart_Dashboard.pbix
-│
-├── testing/
-│   ├── test_data_quality.py
-│   ├── test_joins.py
-│   ├── test_aggregations.py
-│   └── test_results.md
-│
-├── troubleshooting/
-│   ├── issue1_data_skew.md
-│   ├── issue2_small_files.md
-│   └── issue3_join_multiplication.md
-│
-├── docs/
-│   ├── final_report.md
-│   ├── individual_contributions.md
-│   ├── demo_script.md
-│   └── setup_instructions.md
-│
-├── README.md
-└── requirements.txt
-```
 
 ---
 
@@ -186,7 +111,7 @@ The product master dataset from Batch 1 is reused during incremental processing.
 
 ---
 
-## 🔍 Implementation Modules
+## 🔍 Project Modules
 
 ### 1. Data Ingestion
 - Reads multiple CSV datasets.
@@ -211,6 +136,7 @@ The product master dataset from Batch 1 is reused during incremental processing.
 - Creates a consolidated dataset for analytics.
 
 ### 5. Sales Analytics
+
 Generates:
 - Daily sales.
 - Monthly sales.
@@ -219,6 +145,7 @@ Generates:
 - Customer lifetime spending.
 
 ### 6. Window Functions
+
 Implements:
 - Top products by category.
 - Top customers by city.
@@ -233,6 +160,7 @@ Implements:
 - Produces updated incremental datasets.
 
 ### 8. Performance Optimization
+
 Demonstrates:
 - Broadcast joins.
 - Data caching.
@@ -242,6 +170,7 @@ Demonstrates:
 Performance results are documented in `output/reports/performance_report.txt`.
 
 ### 9. SQL Validation
+
 Uses MySQL Workbench to:
 - Check record counts.
 - Identify duplicate IDs.
@@ -250,6 +179,7 @@ Uses MySQL Workbench to:
 - Validate relationships between tables.
 
 ### 10. Business Analysis
+
 Uses SQL queries to analyze:
 - Total revenue.
 - Total orders.
@@ -260,13 +190,12 @@ Uses SQL queries to analyze:
 - Payment and delivery status.
 
 ### 11. Power BI Dashboard
-Provides business-focused visualization of sales, customers, products, and order performance.
+
+Provides business-focused visualizations of sales, customers, products, and order performance.
 
 ---
 
 ## 📈 Generated Outputs
-
-The project generates the following analytical reports:
 
 | Report | Description |
 |---|---|
@@ -288,16 +217,18 @@ Data quality results are available in:
 
 ---
 
-## 👥 Team Members and Contributions
+## 👥 Team Members and Roles
 
-| Member | Responsibility |
+| Team Member | Role |
 |---|---|
-| Twinkle | Data ingestion, cleaning, and validation |
-| Kaviya | Data joins, sales analytics, window functions, incremental processing, and performance optimization |
-| Trisha | SQL validation and business analysis |
-| Pujitha | Power BI dashboard and documentation |
+| Twinkle | Data Ingestion, Data Cleaning & Validation |
+| Kaviya | Data Joins, Sales Analytics, Window Functions, Incremental Processing & Performance Optimization |
+| Trisha | SQL Validation & Business Analysis |
+| Pujitha | Power BI Dashboard & Documentation |
 
-All members collaborate through the shared GitHub repository.
+### Team Collaboration
+
+All team members collaborate through a shared GitHub repository for version control, code integration, documentation, and project completion.
 
 ---
 
@@ -354,7 +285,7 @@ Ensure the required input datasets are present in the expected folders before ru
 3. Execute `sql/validation_queries.sql`.
 4. Execute `sql/business_queries.sql`.
 
-### Step 6: Power BI
+### Step 6: Power BI Dashboard
 
 Open the dashboard file:
 
@@ -403,7 +334,7 @@ Test files are available in the `testing/` folder.
 
 QuickCart demonstrates an end-to-end e-commerce data engineering and analytics workflow using PySpark, Python, MySQL, and Power BI.
 
-The project transforms raw transactional data into structured datasets and business insights through data cleaning, validation, joining, analytics, incremental processing, and visualization.
+The project transforms raw transactional data into structured datasets and meaningful business insights through data cleaning, validation, joining, analytics, incremental processing, and visualization.
 
 ---
 
