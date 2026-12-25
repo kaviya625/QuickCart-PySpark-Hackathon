@@ -1,0 +1,26 @@
+# ==========================================
+# QUICKCART - PYSPARK PROJECT
+# Python Dependencies
+# ==========================================
+
+# Distributed data processing
+pyspark==4.2.0
+
+# Data manipulation and analysis
+pandas
+numpy
+
+# Configuration management
+PyYAML
+
+# Testing framework
+pytest
+
+# Data format support
+pyarrow
+
+# Date and time utilities
+python-dateutil
+
+# Progress monitoring
+tqdm
