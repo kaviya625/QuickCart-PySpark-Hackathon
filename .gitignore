@@ -1,0 +1,93 @@
+# ==========================================
+# QUICKCART - PYSPARK PROJECT
+# Git Ignore Configuration
+# ==========================================
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python package files
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# PyCharm settings
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log files
+*.log
+logs/*
+!logs/.gitkeep
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# Spark temporary files
+spark-warehouse/
+metastore_db/
+derby.log/
+*.crc
+
+# Hadoop temporary files
+hadoop/
+tmp/
+
+# Generated output data
+# Uncomment these if generated datasets should not be committed.
+# outputs/cleaned/
+# outputs/rejected/
+# outputs/curated/
+# outputs/parquet/
+
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Credentials and private keys
+*.pem
+*.key
+credentials.json
+service-account.json
+
+# Power BI temporary lock files
+*.pbix.lock
+
+# Excel temporary files
+~$*.xlsx
+~$*.xls
+
+# Windows shortcuts
+*.lnk
